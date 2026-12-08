@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.vscode/
+
+CATATAN_APP.md
+
+.env
+nota.txt
+
+notangka_be.json
+data_lagu.json
+
+# file lokal (Apps Script, alat ukur font, dll) — tidak di-push
+lokal/
+metrik-font.json
